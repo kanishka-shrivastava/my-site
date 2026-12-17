@@ -242,6 +242,7 @@
     .form-select option { background: #1C1008; color: var(--cream); }
     .form-textarea { resize: vertical; min-height: 110px; line-height: 1.6; }
     .form-submit { width: 100%; justify-content: center; margin-top: 0.2rem; }
+    .form-submit:disabled { opacity: 0.7; cursor: wait; transform: none; }
     .form-success { display: none; text-align: center; font-size: 0.88rem; color: #4ade80; font-weight: 500; margin-top: 0.5rem; padding: 0.75rem; background: rgba(74,222,128,0.08); border: 1px solid rgba(74,222,128,0.2); border-radius: 0.75rem; }
     .form-error { display: none; text-align: center; font-size: 0.88rem; color: #f87171; font-weight: 500; margin-top: 0.5rem; padding: 0.75rem; background: rgba(248,113,113,0.08); border: 1px solid rgba(248,113,113,0.2); border-radius: 0.75rem; }
 
@@ -418,10 +419,37 @@
         <a class="btn btn-gold" href="https://n8n.io/creators/kanishka-shrivastava/" target="_blank" rel="noreferrer">View creator profile <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg></a>
       </div>
       <div class="templates-grid">
-        <article class="template-card"><div class="template-icon">💬</div><div class="template-name">WhatsApp Lead Qualifier</div><p class="template-desc">AI qualifies inbound leads over WhatsApp, scores them, and routes hot leads to a CRM dashboard automatically.</p><div class="template-stack"><span>WhatsApp API</span><span>Supabase</span><span>Groq</span></div></article>
-        <article class="template-card"><div class="template-icon">🛍️</div><div class="template-name">D2C Order + Returns Flow</div><p class="template-desc">Handles order confirmations, return requests, and status updates for D2C e-commerce brands. Zero manual work.</p><div class="template-stack"><span>WhatsApp</span><span>Sheets</span><span>Groq</span></div></article>
-        <article class="template-card"><div class="template-icon">🍽️</div><div class="template-name">Restaurant Reservation Bot</div><p class="template-desc">AI-powered reservation system for restaurants. Collects bookings via WhatsApp and logs to Supabase.</p><div class="template-stack"><span>WhatsApp</span><span>Supabase</span><span>n8n</span></div></article>
-        <article class="template-card"><div class="template-icon">🏥</div><div class="template-name">Clinic Appointment Bot</div><p class="template-desc">Automates appointment booking, confirmations, and reminders for small clinics via WhatsApp.</p><div class="template-stack"><span>WhatsApp API</span><span>Supabase</span><span>Gemini</span></div></article>
+        <article class="template-card">
+          <div class="template-icon">⚙️</div>
+          <div class="template-name">Generate &amp; Evaluate AI Prompts</div>
+          <p class="template-desc">Receives a goal via webhook, generates three prompt candidates with Gemini, OpenRouter, and Groq, then uses Cohere to select the best one and stores it in Supabase. (4,139 views)</p>
+          <div class="template-stack"><span>Gemini</span><span>OpenRouter</span><span>Groq</span><span>Cohere</span><span>Supabase</span></div>
+          <a class="project-link" href="https://n8n.io/workflows/16063/" target="_blank" rel="noopener noreferrer">Open workflow <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg></a>
+        </article>
+
+        <article class="template-card">
+          <div class="template-icon">🎬</div>
+          <div class="template-name">Daily AI News YouTube Shorts</div>
+          <p class="template-desc">Turns the latest AI News RSS headline into a 9:16 YouTube Short daily—generating the script with Groq, voiceover with VoiceRSS, footage from Pexels, rendering via Shotstack, and auto-uploading to YouTube. (896 views)</p>
+          <div class="template-stack"><span>Groq</span><span>VoiceRSS</span><span>Pexels</span><span>Shotstack</span><span>YouTube</span></div>
+          <a class="project-link" href="https://n8n.io/workflows/16201/" target="_blank" rel="noopener noreferrer">Open workflow <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg></a>
+        </article>
+
+        <article class="template-card">
+          <div class="template-icon">🏠</div>
+          <div class="template-name">WhatsApp Real Estate Lead Qualifier</div>
+          <p class="template-desc">Triggers on incoming WhatsApp messages, uses Gemini to extract and score lead details, saves them to Supabase, and alerts the agent only for high-intent inquiries. (275 views)</p>
+          <div class="template-stack"><span>WhatsApp API</span><span>Gemini</span><span>Supabase</span></div>
+          <a class="project-link" href="https://n8n.io/workflows/16964/" target="_blank" rel="noopener noreferrer">Open workflow <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg></a>
+        </article>
+
+        <article class="template-card">
+          <div class="template-icon">📄</div>
+          <div class="template-name">Resume PDF ATS Fit Analyzer</div>
+          <p class="template-desc">Accepts a resume PDF via webhook, extracts the text, and uses OpenRouter GPT to return a structured JSON ATS score, missing skills, and improvement suggestions. (270 views)</p>
+          <div class="template-stack"><span>OpenRouter</span><span>Webhook</span><span>PDF</span></div>
+          <a class="project-link" href="https://n8n.io/workflows/15942/" target="_blank" rel="noopener noreferrer">Open workflow <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 13L13 3M13 3H7M13 3v6"/></svg></a>
+        </article>
       </div>
       <div class="view-all-wrap"><a class="btn btn-ghost" href="https://n8n.io/creators/kanishka-shrivastava/" target="_blank" rel="noreferrer">View all 30+ templates →</a></div>
     </div>
@@ -482,7 +510,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer-inner">
-        <span class="footer-copy">© 2026 Kanishka Shrivastava · AI | Automation | Workflow Specialist · Bhopal, India</span>
+        <span class="footer-copy">© 2025 Kanishka Shrivastava · AI | Automation | Workflow Specialist · Bhopal, India</span>
         <div class="footer-links">
           <a href="mailto:shrivastavakanishka06@gmail.com">Email</a>
           <a href="https://www.linkedin.com/in/kanishka-shrivastava-496785336" target="_blank" rel="noreferrer">LinkedIn</a>

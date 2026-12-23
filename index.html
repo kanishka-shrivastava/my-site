@@ -174,11 +174,11 @@ form.addEventListener('submit',async e=>{
   e.preventDefault();
   if(form.elements.website.value)return;
   const btn=form.querySelector('button');
-  btn.disabled=true;statusEl.textContent='Sending. This can take a minute.';
+  btn.disabled=true;statusEl.textContent='Sending.';
   const f=form.elements;
   try{
-    const res=await fetch('https://n8n-service-utzr.onrender.com/webhook/contact-form',{method:'POST',headers:{'Content-Type':'application/json'},
-      body:JSON.stringify({name:f.namedItem('name').value.trim(),email:f.email.value.trim(),subject:f.subject.value,message:f.message.value.trim()})});
+    const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({access_key:'a9c2b7db-141f-4b12-9fe8-abb2b384628f',name:f.namedItem('name').value.trim(),email:f.email.value.trim(),subject:'Portfolio enquiry: '+f.subject.value,message:f.message.value.trim()})});
     if(!res.ok)throw 0;
     form.reset();statusEl.textContent='Message sent. I’ll get back to you soon.';
   }catch{statusEl.textContent='Your message didn’t send. Please email shrivastavakanishka06@gmail.com';}

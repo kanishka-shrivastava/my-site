@@ -61,6 +61,9 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.8rem;color:var
 .shot{width:100%;aspect-ratio:16/9;object-fit:contain;background:#141A10;border-radius:.75rem}
 .art{height:150px;display:grid;place-items:center;font-size:3.5rem;border-radius:.75rem;border:1px solid var(--line);background:linear-gradient(135deg,#152808,#221508)}
 .card strong{color:var(--cream)}
+.four{margin-top:0}
+.ico{font-size:1.5rem}
+@media(max-width:760px){.four{grid-template-columns:1fr 1fr;gap:.75rem}.four .card{padding:1rem}}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-DNF2ESDT4S"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DNF2ESDT4S');</script>
@@ -83,12 +86,21 @@ footer{border-top:1px solid var(--line);padding:2rem 0;font-size:.8rem;color:var
 </header>
 
 <section id="about">
-  <div class="wrap two">
-    <div>
-      <h2>About me</h2>
-      <p class="lead">I work where operations get messy: missed follow-ups, repeated manual updates, scattered data and tools that don’t talk to each other. I design automations that bring order, with human control where it matters.</p>
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>About me</h2>
+        <p class="lead">I work where operations get messy: missed follow-ups, repeated manual updates, scattered data and tools that don’t talk to each other.</p>
+        <p class="lead">I design automations that bring order to that, with logic, memory and human control where it matters.</p>
+        <ul class="tags" style="margin-top:1.75rem"><li>AI agents</li><li>Workflow automation</li><li>Prompt engineering</li><li>n8n</li><li>REST APIs</li><li>Webhooks</li><li>JavaScript</li></ul>
+      </div>
+      <div class="grid four">
+      <div class="card"><div class="ico" aria-hidden="true">🤖</div><h3>AI agents</h3><p>Multi-step agents that classify, draft, decide and escalate.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⚡</div><h3>Workflow automation</h3><p>n8n systems connecting CRMs, WhatsApp, databases and more.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🔌</div><h3>API integrations</h3><p>Clean connections between tools that have an API.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">📊</div><h3>Dashboards</h3><p>Operational command centres built in HTML, CSS and JavaScript.</p></div>
+      </div>
     </div>
-    <ul class="tags"><li>AI agents</li><li>Workflow automation</li><li>Prompt engineering</li><li>n8n</li><li>REST APIs</li><li>Webhooks</li><li>JavaScript</li></ul>
   </div>
 </section>
 
